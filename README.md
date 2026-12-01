@@ -13,9 +13,9 @@ My app answers three questions:
 
 | Sub-question | How the app answers it |
 | --- | --- |
-| **1. Ratings:** Which cafés have the highest overall ratings and most consistent positive feedback? | Groups cafés by name and city, compares their average ratings and review counts, and analyzes customer sentiment using Gemini. |
-| **2. Affordability:** Which top-rated cafés offer the best balance of quality and affordability? | Filters cafés with ratings of at least 4.0 and sorts them by the cost for two people using pandas. |
-| **3. Customer experience:** How do cities compare on coffee quality, seating, and Wi-Fi? | 
+| **1.| Ratings:** Which cafés have the highest overall ratings and most consistent positive feedback? | Groups cafés by name and city, compares their average ratings and review counts, and analyzes customer sentiment using Gemini. |
+| **2.| Affordability:** Which top-rated cafés offer the best balance of quality and affordability? | Filters cafés with ratings of at least 4.0 and sorts them by the cost for two people using pandas. |
+| **3.| Customer experience:** How do cities compare on coffee quality, seating, and Wi-Fi? | 
 
 Sends written customer reviews to Gemini for classification and compares the results across cities using pandas.
 ## Data

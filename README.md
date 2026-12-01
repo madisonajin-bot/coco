@@ -68,19 +68,19 @@ Cocoa Patisserie and Bakery is the most affordable option in this shortlist. SLA
 
 ### Sub-question 3: Customer experience
 
-Gemini analyzes written customer reviews to identify feedback about different aspects of the café experience.
+Gemini analyzed 48 customer reviews across 10 cities.
 
-| Category | What Gemini analyzes |
-|---|---|
-| Sentiment | Overall customer satisfaction |
-| Coffee quality | Customer opinions about coffee quality and taste |
-| Seating | Customer feedback about seating and comfort |
-| Wi-Fi | Customer feedback about internet availability and quality |
+| Category | Positive | Negative | Mixed | Unknown |
+|---|---:|---:|---:|---:|
+| Coffee quality | 10 | 6 | 1 | 31 |
+| Seating | 4 | 3 | 0 | 41 |
+| Wi-Fi | 0 | 0 | 0 | 48 |
 
-The classified reviews are grouped by city using pandas to compare customer experiences. See the city comparison output in the notebook for the results from the latest Gemini run.
+Chandigarh, Indore, and Surat had the most positive coffee feedback in the sampled reviews, with two positive reviews each.
 
-Since only a sample of reviews is classified, the results provide general insights rather than a complete assessment of every café in each city.
+Gemini identified 17 reviews with usable coffee feedback and seven with usable seating feedback. None of the sampled reviews provided enough information to evaluate Wi-Fi.
 
+The small sample size limits the ability to make definitive conclusions about each city's cafés.
 ### The recommendation
 
 | Café | Rating | Cost for two | Recommended for |
